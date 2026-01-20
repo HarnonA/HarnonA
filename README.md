@@ -21,4 +21,4 @@ Fun facts:
 
 &ensp;&ensp;<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Pok%C3%A9_Ball_icon.svg/1026px-Pok%C3%A9_Ball_icon.svg.png" width="16px" /> My interest in technology started playing pokemon
 
-📍 Maceió, Alagoas, Brazil
+📍 Brazil
