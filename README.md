@@ -1,24 +1,22 @@
-Hello there, I'm Harnon Anízio 🖖
+# Hello there, I'm Harnon Anízio! 🖖
 
-&ensp;&ensp;🎓 I've a B.S. in Computer Science,
+👨‍💻 **Software Engineer | Full-Stack Developer**
 
-&ensp;&ensp;🎓 MBA in Information Security,
+I hold a **B.S. in Computer Science**, an **MBA in Information Security**, an **MBA in Financial Management and Accounting**, and a **Master's degree in Artificial Intelligence**.
 
-&ensp;&ensp;🎓 Specialization in Cloud Computing projects.
+I build scalable web and mobile applications, with a strong focus on:
 
+- **Frontend:** React, Next, Angular
+- **Backend:** Node.js, JavaScript, TypeScript
+- **Mobile**: React Native, Flutter
+- **Cloud**: AWS, GCP, Heroku
+- **Other technologies:** Java, Python, C/C++, Cloud Computing
 
-💻 Software engineer focused in React, React Native, JavaScript, TypeScript and Node.js.
+I'm passionate about software architecture, performance optimization, information security, and building solutions that solve real-world problems.
 
-🗣️ Languages: 🇧🇷 🇺🇸 🇪🇸 🇫🇷 🇨🇳*
+🗣️ **Languages:** 🇧🇷 Portuguese · 🇺🇸 English · 🇪🇸 Spanish · 🇫🇷 French · 🇨🇳 Chinese*
 
-📚 Always learning.
+📚 Always learning, building, and exploring new technologies.
 
-Fun facts:
-
-&ensp;&ensp;💪 I already ran a half marathon
-
-&ensp;&ensp;🎖️ I received the honor of 'Most Disciplined' by the Army
-
-&ensp;&ensp;<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Pok%C3%A9_Ball_icon.svg/1026px-Pok%C3%A9_Ball_icon.svg.png" width="16px" /> My interest in technology started playing pokemon
 
 📍 Brazil
