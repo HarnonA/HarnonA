@@ -2,7 +2,12 @@
 
 👨‍💻 **Software Engineer | Full-Stack Developer**
 
-I hold a **B.S. in Computer Science**, an **MBA in Information Security**, an **MBA in Financial Management and Accounting**, and a **Master's degree in Artificial Intelligence**.
+I hold:
+- a **B.S. in Computer Science**,
+- an **MBA in Information Security**,
+- a **Specialization in Cloud Computing**,
+- an **MBA in Financial Management and Accounting**,
+- and a **Master's degree in Artificial Intelligence**.
 
 I build scalable web and mobile applications, with a strong focus on:
 
